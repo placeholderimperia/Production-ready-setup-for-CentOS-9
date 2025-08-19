@@ -1,6 +1,5 @@
 # Production-ready-setup-for-CentOS-9
 Production-ready setup for CentOS 9 with WildFly + PostgreSQL + Nginx + Let’s Encrypt, step by step, so that your website can be visible on the internet via HTTPS.
-production-ready setup за CentOS 9 с WildFly + PostgreSQL + Nginx + Let’s Encrypt, стъпка по стъпка, за да може сайтът ти да бъде видим в интернет през HTTPS.
 
 1️⃣ Подготовка на виртуалката (CentOS 9)
 
